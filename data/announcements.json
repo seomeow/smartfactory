@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21 15:38 KST",
-  "count": 32,
-  "open_count": 32,
+  "updated_at": "2026-12-23 15:45 KST",
+  "count": 31,
+  "open_count": 31,
   "soon_count": 0,
   "closed_count": 0,
   "items": [
@@ -69,24 +69,6 @@
       "pbancSn": "2"
     },
     {
-      "title": "2026년 경북형(포항) 스마트공장(기초단계) 구축지원사업 3차모집 공고(동일수준)",
-      "status": "접수중",
-      "start": "2026-09-30 00:00 ~ 2027-01-01 00:00",
-      "end": "",
-      "link": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0205",
-      "pbancId": "2026-N-0205",
-      "pbancSn": "1"
-    },
-    {
-      "title": "2026년 경북형(포항) 스마트공장(기초단계) 구축지원사업 3차모집 공고(신규구축)",
-      "status": "접수중",
-      "start": "2026-09-30 00:00 ~ 2027-01-01 00:00",
-      "end": "",
-      "link": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0204",
-      "pbancId": "2026-N-0204",
-      "pbancSn": "1"
-    },
-    {
       "title": "[세종]2026년 제조DX멘토단 활용지원사업(구축지도) 도입기업 모집 공고",
       "status": "접수중",
       "start": "2026-08-01 00:00 ~ 2026-12-31 18:00",
@@ -123,12 +105,12 @@
       "pbancSn": "1"
     },
     {
-      "title": "2026년 경북형 스마트공장(기초단계) 구축지원 사업 2차모집_(신규구축)",
+      "title": "[LS일렉트릭] 대중소 상생형 스마트공장 구축지원사업_클라우드B",
       "status": "접수중",
-      "start": "2026-05-26 00:00 ~ 2026-12-31 17:00",
-      "end": "",
-      "link": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0090",
-      "pbancId": "2026-N-0090",
+      "start": "2026-07-15 00:00 ~ 2026-07-16 12:00",
+      "end": "2026-07-22 09:00 ~ 2026-12-24 23:40",
+      "link": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0144",
+      "pbancId": "2026-N-0144",
       "pbancSn": "1"
     },
     {
@@ -139,6 +121,15 @@
       "link": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0090",
       "pbancId": "2026-N-0090",
       "pbancSn": "3"
+    },
+    {
+      "title": "2026년 경북형 스마트공장(기초단계) 구축지원 사업 2차모집_(신규구축)",
+      "status": "접수중",
+      "start": "2026-05-26 00:00 ~ 2026-12-31 17:00",
+      "end": "",
+      "link": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0090",
+      "pbancId": "2026-N-0090",
+      "pbancSn": "1"
     },
     {
       "title": "[강원] 2026년 제조DX멘토단 활용지원사업(구축지도) 도입기업 모집 공고",
@@ -258,12 +249,12 @@
       "pbancSn": "3"
     },
     {
-      "title": "2026년 스마트공장 수준확인 사업 공고",
+      "title": "2026년도 제조DX멘토단 활용지원(사전기획) 도입기업 모집 공고",
       "status": "접수중",
-      "start": "2026-01-30 17:00 ~ 2026-12-31 17:00",
+      "start": "2026-02-02 09:00 ~ 2026-12-31 23:50",
       "end": "",
-      "link": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0005",
-      "pbancId": "2026-N-0005",
+      "link": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0011",
+      "pbancId": "2026-N-0011",
       "pbancSn": "1"
     },
     {
@@ -276,12 +267,12 @@
       "pbancSn": "1"
     },
     {
-      "title": "2026년도 제조DX멘토단 활용지원(사전기획) 도입기업 모집 공고",
+      "title": "2026년 스마트공장 수준확인 사업 공고",
       "status": "접수중",
-      "start": "2026-02-02 09:00 ~ 2026-12-31 23:50",
+      "start": "2026-01-30 17:00 ~ 2026-12-31 17:00",
       "end": "",
-      "link": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0011",
-      "pbancId": "2026-N-0011",
+      "link": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0005",
+      "pbancId": "2026-N-0005",
       "pbancSn": "1"
     },
     {
